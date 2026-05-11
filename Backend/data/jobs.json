@@ -1,0 +1,7 @@
+{
+  "Data Scientist": ["Python", "Machine Learning", "Statistics", "SQL", "Pandas", "NumPy"],
+  "Machine Learning Engineer": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "AWS"],
+  "Frontend Developer": ["HTML", "CSS", "JavaScript", "React", "TypeScript"],
+  "Backend Developer": ["Python", "Java", "Node.js", "SQL", "Docker", "AWS"],
+  "Full Stack Developer": ["HTML", "CSS", "JavaScript", "React", "Node.js", "SQL", "Git"]
+}

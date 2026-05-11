@@ -1,0 +1,10 @@
+{
+  "obsolete_skills": {
+    "jQuery": "React / Modern JavaScript",
+    "AngularJS": "Angular (2+) / React / Vue",
+    "Flash": "HTML5 Canvas / WebGL",
+    "SVN": "Git",
+    "Objective-C": "Swift",
+    "CoffeeScript": "TypeScript / ES6+"
+  }
+}
